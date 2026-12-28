@@ -136,6 +136,15 @@ watermark**, the full toolkit does all of that locally:
 - One-time $24 payment, no subscription
 - Crypto checkout supported: **BTC / LTC / SOL / USDT — no KYC**
 
+## Compare: Free Lite vs. Starter vs. Pro vs. Mega Bundle
+
+| Tier | What You Get | Price (One-Time) | Link |
+| --- | --- | --- | --- |
+| **Free Lite (This Repo)** | Basic offline PDF text/field inspection CLI (MIT) | $0 | GitHub |
+| **PDF Invoice Renamer Mini** | Auto-rename PDFs to `YYYY-MM-DD_Vendor_Amount.pdf` + CSV export | $7 | [Get on Shoppex](https://jess-dev-tools.myshoppex.io/product/pdf-invoice-renamer-csv-mini-extractor-v1-0-offline-python) |
+| **PDF & Invoice Batch Automation Pro** | Batch rename, multi-currency Excel summary, table export, merge/split/watermark | $24 | [Get on Shoppex](https://jess-dev-tools.myshoppex.io/product/pdf-invoice-batch-automation-toolkit-v1-0) |
+| **All-Access Complete Mega Bundle v2.0** | All offline Python suites + n8n 5-workflow pack + AI Coding + Shorts + 1099-DA/DAC8 (Value $397, Save 68%) | $129 | [Get on Shoppex](https://jess-dev-tools.myshoppex.io/product/all-access-complete-mega-bundle-v2-0-every-offline-tool-n8n-workflow-129-value-397-save-68) |
+
 ## License
 
 [MIT](LICENSE) © 2026 Jess Dev Tools
